@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expense Tracker - Starter Template</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Expense Tracker</h1>
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+      <button class="filter-btn" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="Food">Food</button>
+      <button class="filter-btn" data-filter="Transport">Transport</button>
+      <button class="filter-btn" data-filter="Bills">Bills</button>
+      <button class="filter-btn" data-filter="Shopping">Shopping</button>
+      <button class="filter-btn" data-filter="Other">Other</button>
+    </div>
+
+    <!-- Expense Form -->
+    <form id="expense-form">
+      <input type="text" id="description" placeholder="Description" required />
+      <input type="number" id="amount" placeholder="Amount" required />
+
+      <select id="category" required>
+        <option value="">Select Category</option>
+        <option value="Food">Food</option>
+        <option value="Transport">Transport</option>
+        <option value="Bills">Bills</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <input type="date" id="date" required />
+
+      <button type="submit">Add Expense</button>
+    </form>
+
+    <!-- Expense Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Description</th>
+          <th>Amount</th>
+          <th>Category</th>
+          <th>Date</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody id="expense-table-body"></tbody>
+    </table>
+
+    <!-- Statistics Section -->
+    <div class="stats" id="stats">
+      <h3>Statistics</h3>
+      <p>Total Expenses: <span id="total-amount">0</span> TND</p>
+      <p>Number of Expenses: <span id="total-count">0</span></p>
+    </div>
+  </div>
+
+  <!-- Script JS -->
+  <script src="app.js"></script>
+</body>
+</html>
